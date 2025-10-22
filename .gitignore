@@ -1,0 +1,22 @@
+# Python cache and artifacts
+__pycache__/
+*.py[cod]
+*.so
+
+# Virtual environment folders
+.venv/
+venv/
+env/
+
+# Local settings and OS files
+.DS_Store
+.env
+
+# Project-generated outputs
+motorcycle_analysis/
+analysis_results_*/
+motorcycle_lean_angle.jpg
+
+# Large model artifacts
+*.safetensors
+*.pt
